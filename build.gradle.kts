@@ -43,8 +43,8 @@ intellijPlatform {
         version = providers.gradleProperty("pluginVersion")
 
         ideaVersion {
-            sinceBuild = "253"
-            untilBuild = "253.*"
+            sinceBuild = "261"
+            untilBuild = "261.*"
         }
     }
 
